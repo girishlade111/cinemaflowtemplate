@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-12-22T06:55:00-08:00",
+  "brand": "Slatehouse",
+  "components": [
+    { "name": "BrandMark", "path": "src/components/ui/BrandMark.tsx", "purpose": "Original Slatehouse SVG slate-frame mark and wordmark" },
+    { "name": "Button / LinkButton", "path": "src/components/ui/Button.tsx", "purpose": "Semantic action buttons with primary, secondary, ghost, destructive, and icon variants" },
+    { "name": "CustomSelect", "path": "src/components/ui/CustomSelect.tsx", "purpose": "Accessible ARIA combobox/listbox replacing native select with full keyboard parity" },
+    { "name": "FormFields", "path": "src/components/ui/FormFields.tsx", "purpose": "TextInput, TextareaField, CheckboxField, and FormStatus primitives" },
+    { "name": "MediaFrame", "path": "src/components/ui/MediaFrame.tsx", "purpose": "Aspect-ratio locked media container with focal point, lazy loading, and captions" },
+    { "name": "Tag", "path": "src/components/ui/Tag.tsx", "purpose": "Metadata and category pills" },
+    { "name": "Avatar", "path": "src/components/ui/Avatar.tsx", "purpose": "Circular portrait avatar with initials fallback" },
+    { "name": "Reveal", "path": "src/components/motion/Reveal.tsx", "purpose": "GSAP ScrollTrigger reveal that honors prefers-reduced-motion and stays visible without JS" },
+    { "name": "SiteHeader", "path": "src/components/layout/SiteHeader.tsx", "purpose": "Three header variants (a, b, c) with full-screen accessible menu drawer" },
+    { "name": "SiteFooter", "path": "src/components/layout/SiteFooter.tsx", "purpose": "Three footer variants (a, b, c) with newsletter integration" },
+    { "name": "NotificationBanner", "path": "src/components/feedback/NotificationBanner.tsx", "purpose": "Three dismissible banner variants with optional localStorage persistence" },
+    { "name": "ShowreelModal", "path": "src/components/feedback/ShowreelModal.tsx", "purpose": "Keyboard-accessible video modal with WebVTT captions and focus restoration" },
+    { "name": "ShowreelTrigger", "path": "src/components/media/ShowreelTrigger.tsx", "purpose": "Client trigger connecting button to ShowreelModal" },
+    { "name": "FAQAccordion", "path": "src/components/shared/FAQAccordion.tsx", "purpose": "Accessible single/multi-open FAQ disclosure accordion" },
+    { "name": "OfficeExplorer", "path": "src/components/shared/OfficeExplorer.tsx", "purpose": "Accessible tab + arrow-key office location carousel" },
+    { "name": "ClientStrip", "path": "src/components/shared/ClientStrip.tsx", "purpose": "Demo collaborator strip" },
+    { "name": "BTSGallery", "path": "src/components/shared/BTSGallery.tsx", "purpose": "Horizontal snap-scroll behind-the-scenes gallery" },
+    { "name": "ProjectCard", "path": "src/components/portfolio/ProjectCard.tsx", "purpose": "Portfolio commission card" },
+    { "name": "PortfolioExplorer", "path": "src/components/portfolio/PortfolioExplorer.tsx", "purpose": "Data-driven category/year filter supporting showcase, grid, and editorial layouts" },
+    { "name": "ArticleCard", "path": "src/components/journal/ArticleCard.tsx", "purpose": "Journal essay card with author avatar and reading time" },
+    { "name": "JournalExplorer", "path": "src/components/journal/JournalExplorer.tsx", "purpose": "Category filter, keyword search, pagination, and 3 journal layouts" },
+    { "name": "TeamCard", "path": "src/components/team/TeamCard.tsx", "purpose": "Leadership portrait card" },
+    { "name": "ServiceCard", "path": "src/components/services/ServiceCard.tsx", "purpose": "Service capability card" },
+    { "name": "ProjectInquiryForm", "path": "src/components/forms/ProjectInquiryForm.tsx", "purpose": "Reusable validated commission brief form with dev-mode API integration" },
+    { "name": "NewsletterForm", "path": "src/components/forms/NewsletterForm.tsx", "purpose": "Validated dispatch signup with dev-mode API integration" },
+    { "name": "CareerApplicationForm", "path": "src/components/forms/CareerApplicationForm.tsx", "purpose": "Demo role application validator" }
+  ]
+}

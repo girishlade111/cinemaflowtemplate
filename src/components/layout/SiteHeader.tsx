@@ -56,8 +56,7 @@ export function SiteHeader({ variant = "a", forceStatic = false }: HeaderProps) 
             <>
               <nav className="desktop-nav" aria-label="Primary left navigation">
                 {siteConfig.primaryNav.slice(0, 3).map((item) => {
-                  const active =
-                    item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
+                  const active = pathname.startsWith(item.href);
                   return (
                     <Link
                       key={item.href}
@@ -111,8 +110,7 @@ export function SiteHeader({ variant = "a", forceStatic = false }: HeaderProps) 
               {variant === "a" && (
                 <nav className="desktop-nav" aria-label="Primary navigation">
                   {siteConfig.primaryNav.map((item) => {
-                    const active =
-                      item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
+                    const active = pathname.startsWith(item.href);
                     return (
                       <Link
                         key={item.href}
