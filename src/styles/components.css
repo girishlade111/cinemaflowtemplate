@@ -711,6 +711,18 @@
   gap: var(--space-4);
 }
 
+.team-card-unified .media-frame img {
+  filter: grayscale(0.72) contrast(1.06);
+  transition:
+    transform var(--duration-slow) var(--ease-standard),
+    filter var(--duration-base) var(--ease-standard);
+}
+
+.team-card-unified:hover .media-frame img,
+.team-card-unified:focus-within .media-frame img {
+  filter: grayscale(0.2) contrast(1.04);
+}
+
 /* Editorial split */
 .split-grid {
   display: grid;

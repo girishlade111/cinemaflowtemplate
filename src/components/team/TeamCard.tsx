@@ -6,7 +6,7 @@ import { MediaFrame } from "@/components/ui/MediaFrame";
 
 export function TeamCard({ member }: { member: TeamMember }) {
   return (
-    <article className="project-card media-hover">
+    <article className="project-card media-hover team-card-unified">
       <Link href={`/team/${member.slug}`} className="stack-4" style={{ display: "flex", flexDirection: "column" }}>
         <MediaFrame media={member.portrait} aspectRatio="4 / 5" />
         <div className="project-card-meta">

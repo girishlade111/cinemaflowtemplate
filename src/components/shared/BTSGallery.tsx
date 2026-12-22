@@ -4,7 +4,12 @@ import { MediaFrame } from "@/components/ui/MediaFrame";
 
 export function BTSGallery({ frames }: { frames: GalleryFrame[] }) {
   return (
-    <div className="scroll-strip" role="region" aria-label="Behind-the-scenes studio gallery">
+    <div
+      className="scroll-strip"
+      role="region"
+      tabIndex={0}
+      aria-label="Behind-the-scenes studio gallery"
+    >
       {frames.map((frame) => (
         <article key={frame.id} className="scroll-strip-item stack-3">
           <MediaFrame media={frame.image} aspectRatio="16 / 10" />

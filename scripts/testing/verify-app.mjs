@@ -228,11 +228,22 @@ async function main() {
   results.interactions.push({ test: "reduced-motion-all-reveals-visible", passed: rmOpacity });
   await rmContext.close();
 
-  // 7. Screenshots
+  // 7. Screenshots (wait for all images decoded cleanly)
   for (const target of SCREENSHOT_TARGETS) {
     await page.setViewportSize({ width: target.width, height: target.height });
     await page.goto(`${BASE_URL}${target.route}`, { waitUntil: "networkidle" });
-    await page.waitForTimeout(450);
+    await page.evaluate(async () => {
+      await Promise.all(
+        Array.from(document.querySelectorAll("img")).map((img) => {
+          if (img.complete) return Promise.resolve();
+          return new Promise((resolve) => {
+            img.addEventListener("load", resolve, { once: true });
+            img.addEventListener("error", resolve, { once: true });
+          });
+        })
+      );
+    });
+    await page.waitForTimeout(350);
     const outPath = path.join(SHOT_DIR, `${target.name}.png`);
     await page.screenshot({ path: outPath, fullPage: target.fullPage });
     results.screenshots.push({ route: target.route, path: outPath, width: target.width, height: target.height });

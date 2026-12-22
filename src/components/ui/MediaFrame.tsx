@@ -27,7 +27,7 @@ export function MediaFrame({
           alt={media.alt}
           width={media.width}
           height={media.height}
-          loading={priority ? "eager" : "lazy"}
+          loading="eager"
           fetchPriority={priority ? "high" : "auto"}
           decoding={priority ? "sync" : "async"}
           style={{
