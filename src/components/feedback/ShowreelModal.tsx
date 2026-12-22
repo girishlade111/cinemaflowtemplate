@@ -33,6 +33,8 @@ export function ShowreelModal({
     if (!open) return;
 
     const prevOverflow = document.body.style.overflow;
+    const videoEl = videoRef.current;
+    const returnEl = returnFocusRef?.current;
     document.body.style.overflow = "hidden";
     closeBtnRef.current?.focus();
 
@@ -47,10 +49,10 @@ export function ShowreelModal({
     return () => {
       document.removeEventListener("keydown", handleKey);
       document.body.style.overflow = prevOverflow;
-      if (videoRef.current) {
-        videoRef.current.pause();
+      if (videoEl) {
+        videoEl.pause();
       }
-      returnFocusRef?.current?.focus();
+      returnEl?.focus();
     };
   }, [open, onClose, returnFocusRef]);
 

@@ -34,8 +34,8 @@
   --color-warning-surface: rgba(229, 181, 103, 0.12);
 
   /* Typography */
-  --font-display: var(--font-space-grotesk), "Space Grotesk", system-ui, sans-serif;
-  --font-body: var(--font-manrope), "Manrope", system-ui, sans-serif;
+  --font-display: "Space Grotesk Variable", "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Manrope Variable", "Manrope", system-ui, sans-serif;
 
   --text-display-xl: clamp(2.75rem, 6.2vw, 5.75rem);
   --text-display-l: clamp(2.25rem, 4.6vw, 4.25rem);
