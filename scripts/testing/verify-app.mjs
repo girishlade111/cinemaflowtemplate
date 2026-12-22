@@ -87,6 +87,21 @@ async function main() {
     const res = await page.goto(`${BASE_URL}${route}`, { waitUntil: "networkidle" });
     const status = res?.status() ?? 0;
     const h1Count = await page.locator("h1").count();
+    await page.evaluate(async () => {
+      window.scrollTo(0, document.body.scrollHeight);
+      await new Promise((r) => setTimeout(r, 150));
+      window.scrollTo(0, 0);
+      await Promise.all(
+        Array.from(document.querySelectorAll("img")).map((img) => {
+          img.loading = "eager";
+          if (img.complete) return Promise.resolve();
+          return new Promise((resolve) => {
+            img.addEventListener("load", resolve, { once: true });
+            img.addEventListener("error", resolve, { once: true });
+          });
+        })
+      );
+    });
     const brokenImgs = await page.evaluate(() => {
       return Array.from(document.querySelectorAll("img"))
         .filter((img) => img.naturalWidth === 0)
@@ -178,7 +193,7 @@ async function main() {
   await page.getByRole("combobox", { name: /Project type/i }).click();
   await page.getByRole("option", { name: "Documentary Film" }).click();
   await page.getByLabel(/Project description/i).fill("Short documentary following architectural restoration crew across two weeks.");
-  await page.getByLabel(/development mode/i).check();
+  await page.getByRole("checkbox", { name: /development mode/i }).check();
   await page.getByRole("button", { name: "Submit project brief" }).click();
   await page.getByText(/Demo inquiry validated/i).waitFor({ timeout: 5000 });
   results.interactions.push({ test: "contact-form-custom-select-and-submit", passed: true });

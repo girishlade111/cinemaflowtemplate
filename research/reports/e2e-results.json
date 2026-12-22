@@ -1,0 +1,685 @@
+{
+  "baseUrl": "http://127.0.0.1:3000",
+  "timestamp": "2026-12-22T15:11:58.225Z",
+  "routeChecks": [
+    {
+      "route": "/",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/home/01",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/home/02",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/home/03",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/layouts",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/team",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/team/elena-vance",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/services",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/services/commercial-production",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/work",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/work/grid",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/work/editorial",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/work/meridian-drift",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/journal",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/journal/grid",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/journal/editorial",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/journal/preparing-a-professional-film-production-schedule",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/journal/category/cinematography",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/careers",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/careers/creative-director",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/coming-soon",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/protected",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/style-guide",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/licenses",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/changelog",
+      "status": 200,
+      "h1Count": 1,
+      "ok": true
+    },
+    {
+      "route": "/this-route-does-not-exist",
+      "status": 404,
+      "ok": true
+    }
+  ],
+  "interactions": [
+    {
+      "test": "expanded-menu-open-escape",
+      "passed": true
+    },
+    {
+      "test": "showreel-modal-open-escape",
+      "passed": true
+    },
+    {
+      "test": "portfolio-category-filter",
+      "passed": true,
+      "detail": "before=6, after=2"
+    },
+    {
+      "test": "office-carousel-and-faq",
+      "passed": true
+    },
+    {
+      "test": "contact-form-custom-select-and-submit",
+      "passed": true
+    },
+    {
+      "test": "reduced-motion-all-reveals-visible",
+      "passed": true
+    }
+  ],
+  "responsiveChecks": [
+    {
+      "route": "/",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/work",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/contact",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/style-guide",
+      "width": 320,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/work",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/contact",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/style-guide",
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/work",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/contact",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/style-guide",
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/work",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/contact",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/style-guide",
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/work",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/contact",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/style-guide",
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "route": "/",
+      "width": 1920,
+      "overflow": false
+    },
+    {
+      "route": "/work",
+      "width": 1920,
+      "overflow": false
+    },
+    {
+      "route": "/contact",
+      "width": 1920,
+      "overflow": false
+    },
+    {
+      "route": "/about",
+      "width": 1920,
+      "overflow": false
+    },
+    {
+      "route": "/style-guide",
+      "width": 1920,
+      "overflow": false
+    }
+  ],
+  "axeViolations": [
+    {
+      "route": "/",
+      "total": 1,
+      "seriousOrCritical": 1,
+      "violations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 47,
+          "help": "Elements must meet minimum color contrast ratio thresholds"
+        }
+      ]
+    },
+    {
+      "route": "/work",
+      "total": 0,
+      "seriousOrCritical": 0,
+      "violations": []
+    },
+    {
+      "route": "/about",
+      "total": 1,
+      "seriousOrCritical": 1,
+      "violations": [
+        {
+          "id": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": 1,
+          "help": "Scrollable region must have keyboard access"
+        }
+      ]
+    },
+    {
+      "route": "/journal",
+      "total": 0,
+      "seriousOrCritical": 0,
+      "violations": []
+    },
+    {
+      "route": "/contact",
+      "total": 0,
+      "seriousOrCritical": 0,
+      "violations": []
+    },
+    {
+      "route": "/style-guide",
+      "total": 0,
+      "seriousOrCritical": 0,
+      "violations": []
+    }
+  ],
+  "consoleErrors": [
+    {
+      "url": "http://127.0.0.1:3000/this-route-does-not-exist",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    },
+    {
+      "url": "http://127.0.0.1:3000/this-route-does-not-exist",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "failedRequests": [
+    {
+      "url": "http://127.0.0.1:3000/_next/static/chunks/33gm_t3wgb8m0.js",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/_next/static/chunks/3tyjs0s1bmlh_.js",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/contact?_rsc=BiuOixuigeBXVJn7",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/_next/static/chunks/1o3v---m_ebc0.js",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/_next/static/chunks/2ym0qin4yqx1-.js",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/work/meridian-drift?_rsc=eiiOH7zg7_-NKkRP",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/work/night-transit?_rsc=eiiOH7zg7_-NKkRP",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/journal/category/cinematography?_rsc=Un9Y1vtbV009hEQN",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/team?_rsc=Un9Y1vtbV009hEQN",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/journal/editorial?_rsc=thfKp9DgpUIEsEZl",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/journal/grid?_rsc=Re8hFTikpIbX-aH0",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/work/analog-signal?_rsc=O86k7HuDA8Ww3tDp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/work/static-choir?_rsc=O86k7HuDA8Ww3tDp",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/work/meridian-drift?_rsc=ayQGX1mAplc7ySgg",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/home/02?_rsc=9H6Uyc_Ut6nDEV3u",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/home/03?_rsc=9H6Uyc_Ut6nDEV3u",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/team/tomas-lindholm?_rsc=m11pNfSuZhiLoM_t",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/team/marcus-chen?_rsc=m11pNfSuZhiLoM_t",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/team/elena-vance?_rsc=m11pNfSuZhiLoM_t",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/journal/organizing-a-documentary-editing-workflow?_rsc=L3dsfSS8sTRPk3Fd",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/journal/building-an-efficient-production-studio?_rsc=L3dsfSS8sTRPk3Fd",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/journal/designing-lighting-for-a-small-production-crew?_rsc=oMz28TUUtvWXqDrJ",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/journal/choosing-color-palettes-for-cinematic-storytelling?_rsc=oMz28TUUtvWXqDrJ",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/home/02?_rsc=RYvklbBFqeTssTR3",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/home/03?_rsc=RYvklbBFqeTssTR3",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/work/grid?_rsc=RYvklbBFqeTssTR3",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/work/editorial?_rsc=RYvklbBFqeTssTR3",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/home/02?_rsc=WsRi_rPjRmox-3zZ",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/home/03?_rsc=NqnrU0Dcsw1Xbs6M",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/work/editorial?_rsc=NqnrU0Dcsw1Xbs6M",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/work/grid?_rsc=_qY1PagFzyCfbcW8",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/home/02?_rsc=KiDagIUlPhVpjWXV",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/home/03?_rsc=KiDagIUlPhVpjWXV",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/work/grid?_rsc=KiDagIUlPhVpjWXV",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/work/editorial?_rsc=KiDagIUlPhVpjWXV",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/team?_rsc=TfQy_cMzPOwxa6xa",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/careers?_rsc=TfQy_cMzPOwxa6xa",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/style-guide?_rsc=TfQy_cMzPOwxa6xa",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/work/editorial?_rsc=_Z_AsjcGwAOiCbs8",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/licenses?_rsc=nVdfYm1K5mIdE0RZ",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/changelog?_rsc=DKU-O8vAh3m1EG6f",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/coming-soon?_rsc=DKU-O8vAh3m1EG6f",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/protected?_rsc=DKU-O8vAh3m1EG6f",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/home/02?_rsc=9eoz6ikm-U7ReHkr",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/work/grid?_rsc=9eoz6ikm-U7ReHkr",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/work/grid?_rsc=-AuRJM-RFp09pGL3",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/home/03?_rsc=-AuRJM-RFp09pGL3",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/team?_rsc=-AuRJM-RFp09pGL3",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/contact?_rsc=XmHDxLn-0irirOMe",
+      "failure": "net::ERR_ABORTED"
+    },
+    {
+      "url": "http://127.0.0.1:3000/assets/videos/slatehouse-reel.webm",
+      "failure": "net::ERR_ABORTED"
+    }
+  ],
+  "brokenImages": [],
+  "screenshots": [
+    {
+      "route": "/",
+      "path": "C:\\Users\\Girish Lade\\OneDrive\\Desktop\\cinemaflowtemplate\\research\\reports\\screenshots\\home-01-desktop.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "route": "/",
+      "path": "C:\\Users\\Girish Lade\\OneDrive\\Desktop\\cinemaflowtemplate\\research\\reports\\screenshots\\home-01-mobile.png",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "route": "/home/02",
+      "path": "C:\\Users\\Girish Lade\\OneDrive\\Desktop\\cinemaflowtemplate\\research\\reports\\screenshots\\home-02-desktop.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "route": "/home/03",
+      "path": "C:\\Users\\Girish Lade\\OneDrive\\Desktop\\cinemaflowtemplate\\research\\reports\\screenshots\\home-03-desktop.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "route": "/work",
+      "path": "C:\\Users\\Girish Lade\\OneDrive\\Desktop\\cinemaflowtemplate\\research\\reports\\screenshots\\work-desktop.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "route": "/work/meridian-drift",
+      "path": "C:\\Users\\Girish Lade\\OneDrive\\Desktop\\cinemaflowtemplate\\research\\reports\\screenshots\\case-study-desktop.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "route": "/about",
+      "path": "C:\\Users\\Girish Lade\\OneDrive\\Desktop\\cinemaflowtemplate\\research\\reports\\screenshots\\about-desktop.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "route": "/journal",
+      "path": "C:\\Users\\Girish Lade\\OneDrive\\Desktop\\cinemaflowtemplate\\research\\reports\\screenshots\\journal-desktop.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "route": "/contact",
+      "path": "C:\\Users\\Girish Lade\\OneDrive\\Desktop\\cinemaflowtemplate\\research\\reports\\screenshots\\contact-desktop.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "route": "/style-guide",
+      "path": "C:\\Users\\Girish Lade\\OneDrive\\Desktop\\cinemaflowtemplate\\research\\reports\\screenshots\\style-guide-desktop.png",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "route": "/this-route-does-not-exist",
+      "path": "C:\\Users\\Girish Lade\\OneDrive\\Desktop\\cinemaflowtemplate\\research\\reports\\screenshots\\not-found-desktop.png",
+      "width": 1440,
+      "height": 900
+    }
+  ]
+}
