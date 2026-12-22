@@ -1,0 +1,978 @@
+{
+  "generatedAt": "2026-12-22T14:54:39.006Z",
+  "totalAssets": 24,
+  "verifiedAssets": 24,
+  "failedAssets": 0,
+  "assets": [
+    {
+      "assetId": "hero-studio-set",
+      "localPath": "/assets/optimized/hero-studio-set.webp",
+      "source": "https://unsplash.com/photos/film-crew-on-soundstage-workspace-br2HgQuvq6I",
+      "sourceUrl": "https://images.unsplash.com/photo-1612544409025-e1f6a56c1152?w=1800&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1600,
+      "height": 900,
+      "aspectRatio": "1600 / 900",
+      "fileSize": 227234,
+      "checksum": "ad1ebf8e1aa894765345ea7e283feb985edc0e4ca74a42a117f5b19f95eab4c0",
+      "altText": "Film crew working around camera and lighting equipment on a dark soundstage",
+      "focalPoint": "50% 45%",
+      "usageRoutes": [
+        "/",
+        "/home/02",
+        "/home/03",
+        "/layouts"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/hero-studio-set.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/hero-studio-set.webp",
+          "width": 1600,
+          "height": 900,
+          "size": 227234
+        },
+        {
+          "path": "/assets/optimized/hero-studio-set-sm.webp",
+          "width": 800,
+          "height": 450,
+          "size": 63088
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "hero-editorial-frame",
+      "localPath": "/assets/optimized/hero-editorial-frame.webp",
+      "source": "https://unsplash.com/s/photos/film-lighting",
+      "sourceUrl": "https://images.unsplash.com/photo-1577190651915-bf62d54d5b36?w=1800&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1600,
+      "height": 900,
+      "aspectRatio": "1600 / 900",
+      "fileSize": 23876,
+      "checksum": "5a85e01bfdb770f355c7cf72060447700cbc726a356746ef59608310812b1d1b",
+      "altText": "Studio lighting rig illuminating a cinematic production set",
+      "focalPoint": "50% 50%",
+      "usageRoutes": [
+        "/home/02",
+        "/about",
+        "/services"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/hero-editorial-frame.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/hero-editorial-frame.webp",
+          "width": 1600,
+          "height": 900,
+          "size": 23876
+        },
+        {
+          "path": "/assets/optimized/hero-editorial-frame-sm.webp",
+          "width": 800,
+          "height": 450,
+          "size": 8672
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "project-meridian",
+      "localPath": "/assets/optimized/project-meridian.webp",
+      "source": "https://unsplash.com/@neganova",
+      "sourceUrl": "https://images.unsplash.com/photo-1763351759077-b5a50c283a1f?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1600,
+      "height": 1000,
+      "aspectRatio": "1600 / 1000",
+      "fileSize": 148254,
+      "checksum": "f97985af9482b0243861d403127c4e31a48a46eb0bea4ad7a6ff36852015bb46",
+      "altText": "Atmospheric landscape captured in muted twilight tones for Meridian documentary",
+      "focalPoint": "50% 50%",
+      "usageRoutes": [
+        "/",
+        "/work",
+        "/work/meridian-drift"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/project-meridian.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/project-meridian.webp",
+          "width": 1600,
+          "height": 1000,
+          "size": 148254
+        },
+        {
+          "path": "/assets/optimized/project-meridian-sm.webp",
+          "width": 800,
+          "height": 500,
+          "size": 44412
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "project-velvet-hour",
+      "localPath": "/assets/optimized/project-velvet-hour.webp",
+      "source": "https://unsplash.com/photos/a-close-up-of-a-car-SQNgUerbjXs",
+      "sourceUrl": "https://images.unsplash.com/photo-1643753072729-d54252008db0?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1600,
+      "height": 1000,
+      "aspectRatio": "1600 / 1000",
+      "fileSize": 145986,
+      "checksum": "55868fcfc63c17b9006bb051ceded86ad9cd479e1e3679bcdb1db97979003502",
+      "altText": "Moody automotive bodywork lit with controlled studio reflections",
+      "focalPoint": "50% 55%",
+      "usageRoutes": [
+        "/",
+        "/work",
+        "/work/night-transit"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/project-velvet-hour.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/project-velvet-hour.webp",
+          "width": 1600,
+          "height": 1000,
+          "size": 145986
+        },
+        {
+          "path": "/assets/optimized/project-velvet-hour-sm.webp",
+          "width": 800,
+          "height": 500,
+          "size": 30306
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "project-analog-signal",
+      "localPath": "/assets/optimized/project-analog-signal.webp",
+      "source": "https://unsplash.com/photos/empty-stage-with-lights-8XxF2kYHIgo",
+      "sourceUrl": "https://images.unsplash.com/photo-1576514129883-2f1d47a65da6?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1600,
+      "height": 1000,
+      "aspectRatio": "1600 / 1000",
+      "fileSize": 54302,
+      "checksum": "3b47f0573c7898e4a2d7be719c2a78e077835f589178110ca644971d9b9f088f",
+      "altText": "Empty performance stage with vertical light bars and projection screen",
+      "focalPoint": "50% 50%",
+      "usageRoutes": [
+        "/",
+        "/work",
+        "/work/analog-signal"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/project-analog-signal.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/project-analog-signal.webp",
+          "width": 1600,
+          "height": 1000,
+          "size": 54302
+        },
+        {
+          "path": "/assets/optimized/project-analog-signal-sm.webp",
+          "width": 800,
+          "height": 500,
+          "size": 18436
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "project-glass-harbor",
+      "localPath": "/assets/optimized/project-glass-harbor.webp",
+      "source": "https://unsplash.com/photos/people-walking-on-street-during-night-time-n5DsOs-lPTU",
+      "sourceUrl": "https://images.unsplash.com/photo-1701624978192-52eb4924c840?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1600,
+      "height": 1000,
+      "aspectRatio": "1600 / 1000",
+      "fileSize": 221404,
+      "checksum": "e2a8e5a24d9cd604072b57e57fdba5de48aecf82b5ae6cfe7d883e2af4f441c6",
+      "altText": "Pedestrians moving across a moody urban street at night",
+      "focalPoint": "50% 55%",
+      "usageRoutes": [
+        "/",
+        "/work",
+        "/work/glass-harbor"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/project-glass-harbor.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/project-glass-harbor.webp",
+          "width": 1600,
+          "height": 1000,
+          "size": 221404
+        },
+        {
+          "path": "/assets/optimized/project-glass-harbor-sm.webp",
+          "width": 800,
+          "height": 500,
+          "size": 65872
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "project-static-choir",
+      "localPath": "/assets/optimized/project-static-choir.webp",
+      "source": "https://unsplash.com/photos/stage-lights-illuminating-a-dark-venue-with-blue-hues-ONYijuqr8aw",
+      "sourceUrl": "https://images.unsplash.com/photo-1678174809803-6ec677a398e0?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1600,
+      "height": 1000,
+      "aspectRatio": "1600 / 1000",
+      "fileSize": 26180,
+      "checksum": "109c1d4101613b7e5d47258f0de01553c27c9ad62cc9a94a136dc5797afbae2f",
+      "altText": "Wide concert lighting beams cutting across a dark auditorium",
+      "focalPoint": "50% 45%",
+      "usageRoutes": [
+        "/",
+        "/work",
+        "/work/static-choir"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/project-static-choir.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/project-static-choir.webp",
+          "width": 1600,
+          "height": 1000,
+          "size": 26180
+        },
+        {
+          "path": "/assets/optimized/project-static-choir-sm.webp",
+          "width": 800,
+          "height": 500,
+          "size": 9852
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "project-iron-kiln",
+      "localPath": "/assets/optimized/project-iron-kiln.webp",
+      "source": "https://unsplash.com/s/photos/stage",
+      "sourceUrl": "https://images.unsplash.com/photo-1558620013-a08999547a36?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1600,
+      "height": 1000,
+      "aspectRatio": "1600 / 1000",
+      "fileSize": 43790,
+      "checksum": "46f705ed0e98b4dd24440719b1eca23f0e4fc17ecbbbaaad8ed845215929a9d9",
+      "altText": "Monochrome stage geometry with dramatic overhead spotlights",
+      "focalPoint": "50% 50%",
+      "usageRoutes": [
+        "/",
+        "/work",
+        "/work/monochrome-session"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/project-iron-kiln.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/project-iron-kiln.webp",
+          "width": 1600,
+          "height": 1000,
+          "size": 43790
+        },
+        {
+          "path": "/assets/optimized/project-iron-kiln-sm.webp",
+          "width": 800,
+          "height": 500,
+          "size": 14728
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "service-cinematography",
+      "localPath": "/assets/optimized/service-cinematography.webp",
+      "source": "https://unsplash.com/photos/professional-camera-rig-with-monitor-and-lenses-feySQdnLQv0",
+      "sourceUrl": "https://images.unsplash.com/photo-1757845701047-69080f6b1139?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1400,
+      "height": 900,
+      "aspectRatio": "1400 / 900",
+      "fileSize": 95404,
+      "checksum": "e6ccfe03bc19c6c31896aef94528009d93886673279dd8eeae79d211828b9624",
+      "altText": "Cinema camera rig mounted with field monitor and prime lenses",
+      "focalPoint": "50% 50%",
+      "usageRoutes": [
+        "/services",
+        "/services/commercial-production"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/service-cinematography.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/service-cinematography.webp",
+          "width": 1400,
+          "height": 900,
+          "size": 95404
+        },
+        {
+          "path": "/assets/optimized/service-cinematography-sm.webp",
+          "width": 700,
+          "height": 450,
+          "size": 29068
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "service-color-grading",
+      "localPath": "/assets/optimized/service-color-grading.webp",
+      "source": "https://unsplash.com/photos/a-screenshot-of-a-computer-Y6oKbxRX0ig",
+      "sourceUrl": "https://images.unsplash.com/photo-1666728451779-85c0bc53d2ef?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1400,
+      "height": 900,
+      "aspectRatio": "1400 / 900",
+      "fileSize": 44464,
+      "checksum": "b57f2f969fd96da80553424866632151d1c2800d335d59bf0edbc36f86ced2bc",
+      "altText": "Post-production grading monitor and dark finishing interface",
+      "focalPoint": "50% 50%",
+      "usageRoutes": [
+        "/services",
+        "/services/color-grading"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/service-color-grading.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/service-color-grading.webp",
+          "width": 1400,
+          "height": 900,
+          "size": 44464
+        },
+        {
+          "path": "/assets/optimized/service-color-grading-sm.webp",
+          "width": 700,
+          "height": 450,
+          "size": 16682
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "service-sound-design",
+      "localPath": "/assets/optimized/service-sound-design.webp",
+      "source": "https://unsplash.com/photos/modern-audio-mixing-console-with-illuminated-controls-and-faders-uo5cF3A_OP8",
+      "sourceUrl": "https://images.unsplash.com/photo-1499007049990-6133dbc5b52a?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1400,
+      "height": 900,
+      "aspectRatio": "1400 / 900",
+      "fileSize": 112412,
+      "checksum": "1977722c2947d10940641f5e549104601fde9760bbc33ef94e467d7209340ce2",
+      "altText": "Illuminated audio mixing console faders inside a sound design room",
+      "focalPoint": "50% 55%",
+      "usageRoutes": [
+        "/services",
+        "/services/sound-design"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/service-sound-design.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/service-sound-design.webp",
+          "width": 1400,
+          "height": 900,
+          "size": 112412
+        },
+        {
+          "path": "/assets/optimized/service-sound-design-sm.webp",
+          "width": 700,
+          "height": 450,
+          "size": 37120
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "service-post-production",
+      "localPath": "/assets/optimized/service-post-production.webp",
+      "source": "https://unsplash.com/s/photos/video-editing",
+      "sourceUrl": "https://images.unsplash.com/photo-1490810194309-344b3661ba39?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1400,
+      "height": 900,
+      "aspectRatio": "1400 / 900",
+      "fileSize": 65478,
+      "checksum": "4b5465d37176085062f754d140935c968229f50d2fd2344931551f0be3e5b4d7",
+      "altText": "Dark editorial suite configured for offline and online film editing",
+      "focalPoint": "50% 50%",
+      "usageRoutes": [
+        "/services",
+        "/services/post-production"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/service-post-production.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/service-post-production.webp",
+          "width": 1400,
+          "height": 900,
+          "size": 65478
+        },
+        {
+          "path": "/assets/optimized/service-post-production-sm.webp",
+          "width": 700,
+          "height": 450,
+          "size": 12924
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "team-elena-vance",
+      "localPath": "/assets/optimized/team-elena-vance.webp",
+      "source": "https://unsplash.com/s/photos/studio-portrait",
+      "sourceUrl": "https://images.unsplash.com/photo-1557053910-d9eadeed1c58?w=1000&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 800,
+      "height": 1000,
+      "aspectRatio": "4 / 5",
+      "fileSize": 61954,
+      "checksum": "b8a4f35b76d77874b8b3a8cfe31df5d432d159bff65fb5f44c3335c3247965e2",
+      "altText": "Studio portrait of Elena Vance, Executive Producer",
+      "focalPoint": "50% 22%",
+      "usageRoutes": [
+        "/about",
+        "/team",
+        "/team/elena-vance"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/team-elena-vance.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/team-elena-vance.webp",
+          "width": 800,
+          "height": 1000,
+          "size": 61954
+        },
+        {
+          "path": "/assets/optimized/team-elena-vance-sm.webp",
+          "width": 400,
+          "height": 500,
+          "size": 11680
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "team-marcus-chen",
+      "localPath": "/assets/optimized/team-marcus-chen.webp",
+      "source": "https://unsplash.com/photos/man-portrait",
+      "sourceUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1000&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 800,
+      "height": 1000,
+      "aspectRatio": "4 / 5",
+      "fileSize": 38024,
+      "checksum": "a3f670ae8029755ca0affc8364a176cacd7d249370ace72a821f54c977809cb1",
+      "altText": "Studio portrait of Marcus Chen, Director of Photography",
+      "focalPoint": "50% 22%",
+      "usageRoutes": [
+        "/about",
+        "/team",
+        "/team/marcus-chen"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/team-marcus-chen.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/team-marcus-chen.webp",
+          "width": 800,
+          "height": 1000,
+          "size": 38024
+        },
+        {
+          "path": "/assets/optimized/team-marcus-chen-sm.webp",
+          "width": 400,
+          "height": 500,
+          "size": 10014
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "team-priya-nair",
+      "localPath": "/assets/optimized/team-priya-nair.webp",
+      "source": "https://unsplash.com/photos/woman-portrait",
+      "sourceUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=1000&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 800,
+      "height": 1000,
+      "aspectRatio": "4 / 5",
+      "fileSize": 25752,
+      "checksum": "675a65651ad5078076118239139c5b511971429538f495be890bb4d228ec42e3",
+      "altText": "Studio portrait of Priya Nair, Lead Colorist",
+      "focalPoint": "50% 20%",
+      "usageRoutes": [
+        "/about",
+        "/team",
+        "/team/priya-nair"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/team-priya-nair.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/team-priya-nair.webp",
+          "width": 800,
+          "height": 1000,
+          "size": 25752
+        },
+        {
+          "path": "/assets/optimized/team-priya-nair-sm.webp",
+          "width": 400,
+          "height": 500,
+          "size": 6672
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "team-tomas-lindholm",
+      "localPath": "/assets/optimized/team-tomas-lindholm.webp",
+      "source": "https://unsplash.com/photos/dramatic-headshot",
+      "sourceUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=1000&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 800,
+      "height": 1000,
+      "aspectRatio": "4 / 5",
+      "fileSize": 67862,
+      "checksum": "79d9ec8087ad2eb6ccac7321a517e3c6066db91b55946796afa18e86cd986a90",
+      "altText": "Studio portrait of Tomas Lindholm, Film Director",
+      "focalPoint": "50% 20%",
+      "usageRoutes": [
+        "/about",
+        "/team",
+        "/team/tomas-lindholm"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/team-tomas-lindholm.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/team-tomas-lindholm.webp",
+          "width": 800,
+          "height": 1000,
+          "size": 67862
+        },
+        {
+          "path": "/assets/optimized/team-tomas-lindholm-sm.webp",
+          "width": 400,
+          "height": 500,
+          "size": 18892
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "office-los-angeles",
+      "localPath": "/assets/optimized/office-los-angeles.webp",
+      "source": "https://unsplash.com/photos/a-modern-minimalist-building-with-strong-shadows-PbPOTwPjoLc",
+      "sourceUrl": "https://images.unsplash.com/photo-1741447419544-f760c35742d4?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1400,
+      "height": 875,
+      "aspectRatio": "1400 / 875",
+      "fileSize": 129610,
+      "checksum": "eb0ab6efb346aaf62e0520663d590df990b858b38415ae5985c6fe92d468830d",
+      "altText": "Minimalist architectural studio facade in Los Angeles with dramatic shadows",
+      "focalPoint": "50% 50%",
+      "usageRoutes": [
+        "/about",
+        "/contact"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/office-los-angeles.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/office-los-angeles.webp",
+          "width": 1400,
+          "height": 875,
+          "size": 129610
+        },
+        {
+          "path": "/assets/optimized/office-los-angeles-sm.webp",
+          "width": 700,
+          "height": 438,
+          "size": 25160
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "office-london",
+      "localPath": "/assets/optimized/office-london.webp",
+      "source": "https://unsplash.com/photos/empty-cinema-hall-with-red-lighting-and-seats-i9QI5bXDXmc",
+      "sourceUrl": "https://images.unsplash.com/photo-1679939909076-b1e3ae070aef?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1400,
+      "height": 875,
+      "aspectRatio": "1400 / 875",
+      "fileSize": 31592,
+      "checksum": "0b5bd2b9d18eaffd561918ea9688a3e7a3e06c911b246567af6b807cfdb7d61d",
+      "altText": "Private screening room inside the London production house",
+      "focalPoint": "50% 50%",
+      "usageRoutes": [
+        "/about",
+        "/contact"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/office-london.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/office-london.webp",
+          "width": 1400,
+          "height": 875,
+          "size": 31592
+        },
+        {
+          "path": "/assets/optimized/office-london-sm.webp",
+          "width": 700,
+          "height": 438,
+          "size": 7908
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "office-tokyo",
+      "localPath": "/assets/optimized/office-tokyo.webp",
+      "source": "https://unsplash.com/photos/modern-skyscrapers-rise-above-a-city-waterfront-pQ-_5Jy3mes",
+      "sourceUrl": "https://images.unsplash.com/photo-1764983431260-2d973a3d6d64?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1400,
+      "height": 875,
+      "aspectRatio": "1400 / 875",
+      "fileSize": 76236,
+      "checksum": "dc3c91222aae453a8db16fd3627a9528c62a9115377f510491ce7e22f10e3431",
+      "altText": "High-rise waterfront architecture near the Tokyo finishing suite",
+      "focalPoint": "50% 45%",
+      "usageRoutes": [
+        "/about",
+        "/contact"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/office-tokyo.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/office-tokyo.webp",
+          "width": 1400,
+          "height": 875,
+          "size": 76236
+        },
+        {
+          "path": "/assets/optimized/office-tokyo-sm.webp",
+          "width": 700,
+          "height": 438,
+          "size": 22528
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "journal-lighting-rig",
+      "localPath": "/assets/optimized/journal-lighting-rig.webp",
+      "source": "https://unsplash.com/photos/black-professional-video-camera-w3FkreIe4ho",
+      "sourceUrl": "https://images.unsplash.com/photo-1574304904744-2e6919c5a2a9?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1400,
+      "height": 875,
+      "aspectRatio": "1400 / 875",
+      "fileSize": 61272,
+      "checksum": "0e60de178db7fdcb4026dff3a89b5b5e83c341f3c0bf6d7a5f3b8a089cc6ea58",
+      "altText": "Close-up of matte black cinema camera body prepared for location shoot",
+      "focalPoint": "50% 50%",
+      "usageRoutes": [
+        "/journal"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/journal-lighting-rig.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/journal-lighting-rig.webp",
+          "width": 1400,
+          "height": 875,
+          "size": 61272
+        },
+        {
+          "path": "/assets/optimized/journal-lighting-rig-sm.webp",
+          "width": 700,
+          "height": 438,
+          "size": 19554
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "journal-location-sound",
+      "localPath": "/assets/optimized/journal-location-sound.webp",
+      "source": "https://unsplash.com/photos/a-microphone-on-a-stand-with-a-blue-background-Bdc59feJOp4",
+      "sourceUrl": "https://images.unsplash.com/photo-1476136236990-838240be4859?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1400,
+      "height": 875,
+      "aspectRatio": "1400 / 875",
+      "fileSize": 21728,
+      "checksum": "77de2bbb85bb966360fa7a7a4c6ea9dfa6e4ef9e601abba4c882ae02b16ae4a0",
+      "altText": "Studio condenser microphone illuminated by cool atmospheric backlight",
+      "focalPoint": "50% 40%",
+      "usageRoutes": [
+        "/journal"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/journal-location-sound.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/journal-location-sound.webp",
+          "width": 1400,
+          "height": 875,
+          "size": 21728
+        },
+        {
+          "path": "/assets/optimized/journal-location-sound-sm.webp",
+          "width": 700,
+          "height": 438,
+          "size": 7622
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "journal-production-board",
+      "localPath": "/assets/optimized/journal-production-board.webp",
+      "source": "https://unsplash.com/photos/professional-video-camera-on-a-tripod-c-qADAulFdE",
+      "sourceUrl": "https://images.unsplash.com/photo-1762859370515-dfddfb7fe1d6?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1400,
+      "height": 875,
+      "aspectRatio": "1400 / 875",
+      "fileSize": 40706,
+      "checksum": "68ea092d3ca8b73e1ca7f86c2e1ba730ad16cd8aeb7eabb03858ce443b24a4e8",
+      "altText": "Professional video camera locked on tripod during pre-light rehearsal",
+      "focalPoint": "50% 50%",
+      "usageRoutes": [
+        "/journal"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/journal-production-board.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/journal-production-board.webp",
+          "width": 1400,
+          "height": 875,
+          "size": 40706
+        },
+        {
+          "path": "/assets/optimized/journal-production-board-sm.webp",
+          "width": 700,
+          "height": 438,
+          "size": 15038
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "bts-extra-1",
+      "localPath": "/assets/optimized/bts-extra-1.webp",
+      "source": "https://unsplash.com/photos/modern-audio-mixing-console-with-illuminated-controls-and-faders-uo5cF3A_OP8",
+      "sourceUrl": "https://images.unsplash.com/photo-1550524756-d07d631274cc?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1400,
+      "height": 875,
+      "aspectRatio": "1400 / 875",
+      "fileSize": 22560,
+      "checksum": "6cbd06bc9ccf32e4c57bf4c9b102a3636bd7388710f9a3ca2a5abb8f580ad2bf",
+      "altText": "Audio fader console during final theatrical stem mix",
+      "focalPoint": "50% 50%",
+      "usageRoutes": [
+        "/about",
+        "/journal"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/bts-extra-1.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/bts-extra-1.webp",
+          "width": 1400,
+          "height": 875,
+          "size": 22560
+        },
+        {
+          "path": "/assets/optimized/bts-extra-1-sm.webp",
+          "width": 700,
+          "height": 438,
+          "size": 8538
+        }
+      ],
+      "validationStatus": "verified"
+    },
+    {
+      "assetId": "bts-extra-2",
+      "localPath": "/assets/optimized/bts-extra-2.webp",
+      "source": "https://unsplash.com/photos/home-studio-desk-with-audio-mixers-v_1lrLKtZqM",
+      "sourceUrl": "https://images.unsplash.com/photo-1591775667978-2222e699c77a?w=1600&q=85&auto=format&fit=crop",
+      "mediaType": "image/webp",
+      "ownership": "Third-party free stock (Unsplash License)",
+      "license": "Unsplash License (https://unsplash.com/license)",
+      "attribution": "Unsplash photographer (see source URL)",
+      "width": 1400,
+      "height": 875,
+      "aspectRatio": "1400 / 875",
+      "fileSize": 79456,
+      "checksum": "99c2e9dab28ada6bc834faac704449ce5b48bad19b1ec75a4314b67c1167ba33",
+      "altText": "Compact finishing desk with audio mixers and monitoring hardware",
+      "focalPoint": "50% 50%",
+      "usageRoutes": [
+        "/about",
+        "/journal"
+      ],
+      "usageComponents": [
+        "MediaFrame"
+      ],
+      "originalFile": "/assets/originals/bts-extra-2.jpg",
+      "optimizedVariants": [
+        {
+          "path": "/assets/optimized/bts-extra-2.webp",
+          "width": 1400,
+          "height": 875,
+          "size": 79456
+        },
+        {
+          "path": "/assets/optimized/bts-extra-2-sm.webp",
+          "width": 700,
+          "height": 438,
+          "size": 27026
+        }
+      ],
+      "validationStatus": "verified"
+    }
+  ]
+}

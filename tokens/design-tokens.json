@@ -1,0 +1,76 @@
+{
+  "name": "Slatehouse Design Tokens",
+  "version": "1.0.0",
+  "description": "Independent semantic token source for Slatehouse film production agency.",
+  "color": {
+    "canvas": { "value": "#101113", "role": "Primary page background" },
+    "canvasSubtle": { "value": "#14161A", "role": "Alternating section ground" },
+    "surface": { "value": "#191B1F", "role": "Card and panel base surface" },
+    "surfaceRaised": { "value": "#24262B", "role": "Interactive hover and elevated surface" },
+    "surfaceOverlay": { "value": "rgba(16, 17, 19, 0.88)", "role": "Modal and menu scrim" },
+    "textPrimary": { "value": "#F3F0E9", "role": "Primary warm bone ink" },
+    "textSecondary": { "value": "#B4B6BE", "role": "Supporting body copy" },
+    "textMuted": { "value": "#8E929D", "role": "Metadata and captions" },
+    "textInverse": { "value": "#101113", "role": "Ink on accent or light buttons" },
+    "border": { "value": "#303339", "role": "Default hairline divider" },
+    "borderSubtle": { "value": "#23252A", "role": "Quiet structural rule" },
+    "borderStrong": { "value": "#4B505A", "role": "Interactive focus and hover edge" },
+    "accent": { "value": "#D6AB72", "role": "Restrained brushed brass accent" },
+    "accentHover": { "value": "#E1BD8A", "role": "Hovered brass accent" },
+    "accentActive": { "value": "#C2965B", "role": "Pressed brass accent" },
+    "accentMuted": { "value": "rgba(214, 171, 114, 0.14)", "role": "Soft accent wash" },
+    "focus": { "value": "#E1BD8A", "role": "Keyboard focus indicator" },
+    "success": { "value": "#79C49C", "role": "Success feedback ink" },
+    "successSurface": { "value": "rgba(121, 196, 156, 0.12)", "role": "Success state fill" },
+    "error": { "value": "#F08C87", "role": "Error and destructive feedback ink" },
+    "errorSurface": { "value": "rgba(240, 140, 135, 0.12)", "role": "Error state fill" },
+    "warning": { "value": "#E5B567", "role": "Warning feedback ink" },
+    "warningSurface": { "value": "rgba(229, 181, 103, 0.12)", "role": "Warning state fill" }
+  },
+  "typography": {
+    "fontDisplay": "Space Grotesk",
+    "fontBody": "Manrope",
+    "scale": {
+      "displayXl": "clamp(2.75rem, 6.2vw, 5.75rem)",
+      "displayL": "clamp(2.25rem, 4.6vw, 4.25rem)",
+      "displayM": "clamp(1.75rem, 3.2vw, 3rem)",
+      "pageHeading": "clamp(2rem, 4vw, 3.5rem)",
+      "sectionHeading": "clamp(1.5rem, 2.5vw, 2.25rem)",
+      "cardHeading": "clamp(1.125rem, 1.5vw, 1.375rem)",
+      "bodyLarge": "clamp(1.0625rem, 1.3vw, 1.25rem)",
+      "body": "1rem",
+      "bodySmall": "0.875rem",
+      "metadata": "0.75rem",
+      "eyebrow": "0.75rem"
+    }
+  },
+  "spacing": {
+    "1": "0.25rem",
+    "2": "0.5rem",
+    "3": "0.75rem",
+    "4": "1rem",
+    "6": "1.5rem",
+    "8": "2rem",
+    "12": "3rem",
+    "16": "4rem",
+    "20": "5rem",
+    "24": "6rem",
+    "32": "8rem",
+    "40": "10rem"
+  },
+  "radius": {
+    "none": "0px",
+    "sm": "2px",
+    "md": "4px",
+    "lg": "8px",
+    "pill": "9999px"
+  },
+  "motion": {
+    "durationFast": "180ms",
+    "durationBase": "280ms",
+    "durationSlow": "450ms",
+    "durationReveal": "700ms",
+    "easeStandard": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "easeExit": "cubic-bezier(0.4, 0, 1, 1)"
+  }
+}
