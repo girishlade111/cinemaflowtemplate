@@ -29,7 +29,7 @@ export function MediaFrame({
           height={media.height}
           loading="eager"
           fetchPriority={priority ? "high" : "auto"}
-          decoding={priority ? "sync" : "async"}
+          decoding="sync"
           style={{
             objectPosition: media.focalPoint ?? "50% 50%",
           }}
